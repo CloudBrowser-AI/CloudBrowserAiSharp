@@ -8,7 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CloudBrowserAiSharp" Version="0.0.6" />
+    <PackageReference Include="CloudBrowserAiSharp" Version="0.0.14" />
   </ItemGroup>
 
 </Project>
